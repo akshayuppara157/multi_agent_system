@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Environment
+.env
+
+# Databases / generated
+chroma_db/
+product_chroma_db/
+social_chroma_db/
+hr_chroma_db/
+
+# Local data (not for repo)
+app/data/
+
+# IDEs
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/
